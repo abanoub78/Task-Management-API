@@ -492,9 +492,9 @@ A ready-to-use Postman collection is included: `TaskManagement.postman_collectio
 
 ## 👤 Author
 
-**Ahmed Ali**
+**Abanoub Yousry**
 
-- GitHub: [@your-username](https://github.com/your-username)
+- GitHub: [@abanoubyousry12](https://github.com/your-username)
 - Email: ahmed@mycompany.com
 
 ---
